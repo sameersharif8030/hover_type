@@ -1,0 +1,11 @@
+export const FLICK_THRESHOLD = 0.06;
+export const PINCH_DEBOUNCE_MS = 150;
+export const SMOOTHING_ALPHA = 0.5;
+export const DETECT_EVERY_N_FRAMES = 1;
+export const PINCH_RELEASE_TIMEOUT_MS = 300;
+export const CLICK_AUDIO_FREQ = 800;
+export const CLICK_AUDIO_DURATION = 0.08;
+export const CALIBRATION_DURATION_MS = 5000;
+export const CALIBRATION_SAMPLE_INTERVAL = 100;
+export const KEYBOARD_HEIGHT_ESTIMATE = 350;
+export const KEYBOARD_MIN_TOP = 80;
