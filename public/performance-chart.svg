@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ff" />
+      <stop offset="100%" stop-color="#f0f" />
+    </linearGradient>
+  </defs>
+  <!-- Axes -->
+  <line x1="50" y1="250" x2="500" y2="250" stroke="#fff" stroke-width="2"/>
+  <line x1="50" y1="250" x2="50" y2="50" stroke="#fff" stroke-width="2"/>
+  <!-- Bars -->
+  <rect x="120" y="250" width "80" height "-42" fill="url(#barGrad)" />
+  <rect x="230" y="250" width "80" height "-96.3" fill="url(#barGrad)" />
+  <rect x="340" y="250" width "80" height "-12" fill="url(#barGrad)" />
+  <rect x="450" y="250" width "80" height "-80" fill="url(#barGrad)" />
+  <rect x="560" y="250" width "80" height "58" fill="url(#barGrad)" />
+  <!-- Labels -->
+  <text x="120" y="270" fill="#fff" font-family="Arial" font-size="14" text-anchor="middle">Latency</text>
+  <text x="230" y="270" fill="#fff" font-family="Arial" font-size="14" text-anchor="middle">Accuracy</text>
+  <text x="340" y="270" fill="#fff" font-family="Arial" font-size="14" text-anchor="middle">CPU</text>
+  <text x="450" y="270" fill="#fff" font-family="Arial" font-size="14" text-anchor="middle">Memory</text>
+  <text x="560" y="270" fill="#fff" font-family="Arial" font-size="14" text-anchor="middle">FPS</text>
+  <!-- Y‑axis labels -->
+  <text x="20" y="60" fill="#fff" font-family="Arial" font-size="14">100%</text>
+  <text x="20" y="130" fill="#fff" font-family="Arial" font-size="14">80%</text>
+  <text x="20" y="200" fill="#fff" font-family="Arial" font-size="14">60%</text>
+  <text x="20" y="270" fill="#fff" font-family="Arial" font-size="14">40%</text>
+  <text x="20" y="340" fill="#fff" font-family="Arial" font-size="14">20%</text>
+</svg>
