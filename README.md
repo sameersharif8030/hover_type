@@ -11,9 +11,9 @@ We've given the project a fresh, eye‑catching look:
 - The keyboard layout is defined in `index.html` and styled via `public/hologram.css`.
 - Feel free to tweak the colours or key shapes in the CSS file.
 
-### Screenshot (add later)
+### Screenshot
 
-![Holographic Keyboard Preview](https://via.placeholder.com/600x300/0ff/000?text=Holographic+Keyboard)
+![Hover Type – Holographic Keyboard](https://github.com/sameersharif8030/hover_type/raw/master/public/screenshot.svg)
 
 ## Setup
 
