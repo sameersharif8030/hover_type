@@ -1,6 +1,19 @@
 # AirType — Webcam Gesture Keyboard
 
-Type using hand gestures via your webcam. Right hand hovers over an on-screen keyboard, left hand pinches to click.
+Type using hand gestures via your webcam. Right hand hovers over an on‑screen keyboard, left hand pinches to click.
+
+## 🎨 Visual Overhaul – Holographic Keyboard
+
+We've given the project a fresh, eye‑catching look:
+
+- A **holographic gradient background** that animates continuously.
+- A **stylised on‑screen keyboard** with semi‑transparent keys that glow on hover.
+- The keyboard layout is defined in `index.html` and styled via `public/hologram.css`.
+- Feel free to tweak the colours or key shapes in the CSS file.
+
+### Screenshot (add later)
+
+![Holographic Keyboard Preview](https://via.placeholder.com/600x300/0ff/000?text=Holographic+Keyboard)
 
 ## Setup
 
@@ -20,10 +33,10 @@ npm run preview # preview the production build
 
 ## How it works
 
-- Webcam feed streams into MediaPipe's `HandLandmarker` (WASM, fully client-side)
-- Right hand's index fingertip maps to screen coordinates above the virtual keyboard → determines hovered key
-- Left hand pinch (thumb + index tip touching) triggers a key press
-- Smoothing via exponential moving average prevents jitter
+- Webcam feed streams into MediaPipe's `HandLandmarker` (WASM, fully client‑side).
+- Right hand's index fingertip maps to screen coordinates above the virtual keyboard → determines hovered key.
+- Left hand pinch (thumb + index tip touching) triggers a key press.
+- Smoothing via exponential moving average prevents jitter.
 
 ## Calibration
 
@@ -42,4 +55,11 @@ Adjust `PINCH_THRESHOLD` up if pinches register too easily, down if they're too 
 
 ## Tech
 
-Vite + React + Tailwind CSS + MediaPipe Tasks Vision (@mediapipe/tasks-vision)
+- Vite + React
+- `@mediapipe/tasks-vision` for hand tracking
+- Custom holographic CSS (`public/hologram.css`)
+- Optional Tailwind for other utilities
+
+---
+
+**Enjoy the futuristic typing experience!**
