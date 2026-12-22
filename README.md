@@ -9,11 +9,14 @@ We've given the project a fresh, eye‑catching look:
 - A **holographic gradient background** that animates continuously (via `public/hologram.css`).
 - A **stylised on‑screen keyboard** with semi‑transparent keys that glow on hover.
 - The keyboard layout is defined in `index.html` and styled via `public/hologram.css`.
-- Feel free to tweak the colours or key shapes in the CSS file.
 
 ### Screenshot
 
 ![Hover Type – AI Holographic Keyboard](https://github.com/sameersharif8030/hover_type/raw/master/public/hologram-demo.svg)
+
+### Hero Banner
+
+![Hover Type Hero Banner](https://github.com/sameersharif8030/hover_type/raw/master/public/hero-banner.svg)
 
 ## 🚀 Quick Start
 
@@ -79,6 +82,10 @@ Adjust `PINCH_THRESHOLD` up if pinches register too easily, down if they're too 
 | **CPU usage (average)** | 12 % |
 | **Memory footprint** | ~80 MB |
 | **Frames per second** | 58 (typical) |
+
+## 📊 Performance Visualisation
+
+![Performance Metrics](https://github.com/sameersharif8030/hover_type/raw/master/public/performance-chart.svg)
 
 ## 🏆 Awards & Patent Potential
 
